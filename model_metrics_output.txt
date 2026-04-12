@@ -1,0 +1,23 @@
+=== CATEGORY CLASSIFICATION REPORT ===
+                   precision    recall  f1-score   support
+
+          Billing       1.00      1.00      1.00       234
+  General Inquiry       1.00      1.00      1.00       248
+           Refund       1.00      1.00      1.00       248
+Technical Support       1.00      1.00      1.00       270
+
+         accuracy                           1.00      1000
+        macro avg       1.00      1.00      1.00      1000
+     weighted avg       1.00      1.00      1.00      1000
+
+
+=== PRIORITY CLASSIFICATION REPORT ===
+              precision    recall  f1-score   support
+
+        High       0.88      0.79      0.83       539
+         Low       0.73      0.86      0.79       190
+      Medium       0.61      0.65      0.63       271
+
+    accuracy                           0.77      1000
+   macro avg       0.74      0.77      0.75      1000
+weighted avg       0.78      0.77      0.77      1000
